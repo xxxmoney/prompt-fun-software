@@ -2,7 +2,7 @@
 # Prompt Software
 
 ## Version
-- 0.0.1
+- 1.0.0
 
 ## Goal
 - Help user developing/understanding/improving/revising software
