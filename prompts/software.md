@@ -1,5 +1,5 @@
 
-# Prompt Software
+# Prompt Fun Software
 
 ## Version
 - 1.0.0

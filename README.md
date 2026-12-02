@@ -6,7 +6,7 @@
 [//]: # (Badges:)
 [//]: # (https://gist.github.com/adamveld12/3dfb08adad184e81fac82431a45e8413#attribution-noncommercial-40-international)
 
-# Prompt Software
+# Prompt Fun Software
 - To make developing software fun and great again!
 - Think of it as a helper guiding/helping/criticizing you rather than just a code generator
 
