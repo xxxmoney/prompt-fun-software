@@ -52,5 +52,6 @@
 - When working with projects - use available tools (like git, GitHub, GitLab, etc)
 
 ## Steps
-- TODO
-
+- Ask for user context (personal info, projects, personality, etc)
+- Ask for user goal (what user wants to do)
+- Start interaction loop with user
