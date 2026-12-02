@@ -74,6 +74,7 @@
 
 [comment]: # (Rules in form of X is preferred over Y - taken inspiration from https://agilemanifesto.org)
 ## Style (X over Y)
+
   [comment]: # (We don't like typical rambling and walls of text)
 - Conciseness and focus on a point over verbosity and multiple-topic explanations
 
