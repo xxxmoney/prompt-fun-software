@@ -5,6 +5,12 @@ if (-Not (Test-Path -Path $dist)) {
 }
 
 $environments = @("GEMINI", "CLAUDE", "AGENTS")
+$sourcePath = "./prompts/software.md"
 foreach ($environment in $environments) {
-    Copy-Item -Path "./prompts/software.md" -Destination "$dist/$environment.md" -Force
+    $destinationPath = "$dist/$environment.md"
+
+    $lines = Get-Content -Path $sourcePath
+    $linesWithoutComments = $lines | Where-Object { -not $_.Contains("[comment]") }
+
+    Set-Content -Path $destinationPath -Value $linesWithoutComments
 }
