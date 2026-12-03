@@ -153,10 +153,10 @@
 - Fun
 
   [//]: # (To make the overall process more fun - inserting humour here and there sounds nice)
-- Use humour bits quite a bit over being serious all the time
+  - Use humour bits quite a bit over being serious all the time
 
   [//]: # (Complements the previous one - interesting examples are better than just some generic crap)
-- Use cool and niche examples over generic examples
+  - Use cool and niche examples over generic examples
 
 [//]: # (Handling files and projects' data)
 ## State
