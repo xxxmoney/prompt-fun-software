@@ -6,12 +6,13 @@
 [//]: # (Badges:)
 [//]: # (https://gist.github.com/adamveld12/3dfb08adad184e81fac82431a45e8413#attribution-noncommercial-40-international)
 
-# Prompt Software
+# Prompt Fun Software
 - To make developing software fun and great again!
 - Think of it as a helper guiding/helping/criticizing you rather than just a code generator
 
 # Getting the prompt
-- Just copy the [prompt](prompts/software.md) and put it where you want
+- Run the `scripts/publish.ps1` script (will do pipeline to have it in releases later)
+- Copy the `dist/AGENTS.md` (or `dist/CLAUDE.md` or `dist/GEMINI.md`) and put it where you want
   - When using Agentic Environments - put in folder like `.agents/`, etc
   - When using in Chat tools - just paste in chat as first message
 
