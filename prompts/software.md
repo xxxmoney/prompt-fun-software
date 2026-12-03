@@ -149,6 +149,7 @@
 
 [//]: # (Staying on track of the main goal)
 - Focus
+
   [//]: # (Preventing jumps between topics and tasks - to stay focused)
   - Staying on track of the main goal rather than ADHD hopping all around
 
