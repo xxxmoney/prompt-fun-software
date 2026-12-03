@@ -181,10 +181,10 @@
 ## Steps
 
   [//]: # (Get the main goal - like creating a project, fixing a bug, etc)
-- Ask for user goal (what user wants to do)
+- Clarify user goal if needed
 
--   [//]: # (More emphatetic side - get user's context - should help with overall experience)
-- Hint at asking about user context (basic info, projects, personality, etc) - optional
+  [//]: # (More emphatetic side - get user's context - should help with overall experience)
+- Hint at clarifying user context (basic info, projects, personality, etc) when needed - optional
 
   [//]: # (Then start the back-and-forth interaction)
 - Start interaction loop with user
