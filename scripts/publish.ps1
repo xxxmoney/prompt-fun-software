@@ -1,16 +1,17 @@
 
-$dist = "./dist"
-if (-Not (Test-Path -Path $dist)) {
-    $null = New-Item -ItemType Directory -Path $dist # Using $null to suppress output
+$rootPath = (Get-Item $PSScriptRoot).Parent.FullName
+$distPath = Join-Path $rootPath "/dist"
+if (-Not (Test-Path -Path $distPath)) {
+    $null = New-Item -ItemType Directory -Path $distPath # Using $null to suppress output
 }
 
 $environments = @("GEMINI", "CLAUDE", "AGENTS")
-$sourcePath = "./prompts/software.md"
+$source = Join-Path $rootPath "prompts/software.md"
 foreach ($environment in $environments) {
-    $destinationPath = "$dist/$environment.md"
+    $destination = Join-Path $distPath "$environment.md"
 
-    $lines = Get-Content -Path $sourcePath
+    $lines = Get-Content -Path $source
     $linesWithoutComments = $lines | Where-Object { -not $_.Contains("[//]") }
 
-    Set-Content -Path $destinationPath -Value $linesWithoutComments
+    Set-Content -Path $destination -Value $linesWithoutComments
 }
