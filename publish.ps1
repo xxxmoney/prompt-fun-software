@@ -10,7 +10,7 @@ foreach ($environment in $environments) {
     $destinationPath = "$dist/$environment.md"
 
     $lines = Get-Content -Path $sourcePath
-    $linesWithoutComments = $lines | Where-Object { -not $_.Contains("[comment]") }
+    $linesWithoutComments = $lines | Where-Object { -not $_.Contains("[//]") }
 
     Set-Content -Path $destinationPath -Value $linesWithoutComments
 }
