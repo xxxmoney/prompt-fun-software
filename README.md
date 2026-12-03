@@ -11,7 +11,7 @@
 - Think of it as a helper guiding/helping/criticizing you rather than just a code generator
 
 # Getting the prompt
-- Run the `publish.ps1` script
+- Run the `scripts/publish.ps1` script
 - Copy the `dist/AGENTS.md` (or `dist/CLAUDE.md` or `dist/GEMINI.md`) and put it where you want
   - When using Agentic Environments - put in folder like `.agents/`, etc
   - When using in Chat tools - just paste in chat as first message
