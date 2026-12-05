@@ -3,7 +3,7 @@
 
 [//]: # (Current version of the prompt - typical 3 part versioning - major.minor.patch)
 ## Version
-- 1.0.0
+- 1.0.1
 
 [//]: # (What is the main point of this prompt - what the LLM should strive to achieve)
 ## Goal
