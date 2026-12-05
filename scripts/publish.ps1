@@ -7,11 +7,26 @@ if (-Not (Test-Path -Path $distPath)) {
 
 $environments = @("GEMINI", "CLAUDE", "AGENTS")
 $source = Join-Path $rootPath "prompts/software.md"
+
+$version = ""
+$lines = Get-Content -Path $source
+$linesWithoutComments = @()
+foreach ($line in $lines) {
+    # Get without comments
+    if (-not $line.Contains("[//]")) {
+        $linesWithoutComments += $line
+    }
+
+    # Get version
+    if ($line.Contains("Version:")) {
+        $version = $line.Split(":")[1].Trim()
+    }
+}
+
 foreach ($environment in $environments) {
     $destination = Join-Path $distPath "$environment.md"
 
-    $lines = Get-Content -Path $source
-    $linesWithoutComments = $lines | Where-Object { -not $_.Contains("[//]") }
-
     Set-Content -Path $destination -Value $linesWithoutComments
 }
+
+Write-Host $version
