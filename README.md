@@ -12,6 +12,7 @@
 - Inspired by
   - [Scrum Manifesto](https://agilemanifesto.org)
   - [NO AI Slop: Manifesto](https://gist.github.com/dexhorthy/4cc96f01be5b1208519e75dad250a948)
+  - [Grug Brained Developer](https://grugbrain.dev)
 
 # Using the prompt
 - Get the latest from [releases](https://github.com/xxxmoney/prompt-fun-software/releases)
