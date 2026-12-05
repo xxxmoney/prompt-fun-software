@@ -1,0 +1,37 @@
+
+name: Build and Release
+
+on:
+  push:
+    branches:
+      - feature-pipeline-publish # Change to master
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: Build Windows
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Build Prompt and Get Version
+        id: version
+        working-directory: ./scripts
+        run: |
+          $APP_VERSION = powershell -file .\publish.ps1
+          echo "APP_VERSION=$APP_VERSION" >> $env:GITHUB_OUTPUT
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: "${{ steps.version.outputs.APP_VERSION }}"
+          name: "v${{ steps.version.outputs.APP_VERSION }}"
+          files: dist/*.md
+          generate_release_notes: true
+
+
