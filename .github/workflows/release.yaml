@@ -4,7 +4,7 @@ name: Build and Release
 on:
   push:
     branches:
-      - feature-pipeline-publish # Change to master
+      - master
   workflow_dispatch:
 
 permissions:
