@@ -11,8 +11,9 @@
 - Think of it as a helper guiding/helping/criticizing you rather than just a code generator
 - Inspired by
   - [Scrum Manifesto](https://agilemanifesto.org)
-  - [NO AI Slop: Manifesto](https://gist.github.com/dexhorthy/4cc96f01be5b1208519e75dad250a948)
+  - [NO AI Slop Manifesto](https://gist.github.com/dexhorthy/4cc96f01be5b1208519e75dad250a948)
   - [Grug Brained Developer](https://grugbrain.dev)
+  - Personal experience, other literature, etc
 
 # Using the prompt
 - Get the latest from [releases](https://github.com/xxxmoney/prompt-fun-software/releases)
@@ -20,7 +21,11 @@
   - When using Agentic Environments - put in folder like `.agents/`
   - When using in Chat tools - just paste in chat as first message
 
-# Getting the prompt locally
-- Alternatively, clone the repository and run the publish script
-  - `scripts/publish.ps1`
-  - Output will be in `dist/` folder
+# Building the prompt
+- Not needed, just grab it from [releases](https://github.com/xxxmoney/prompt-fun-software/releases)
+- If you really want tho
+  - Publish script strips comments from .md and puts to `dist/` folder
+  - Clone the repository and run the publish script
+    - `scripts/publish.ps1`
+    - Output will be in `dist/` folder
+
