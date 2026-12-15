@@ -29,6 +29,10 @@ Version: 1.0.1
   [//]: # (LLMs tend to take average solutions - which could be overcomplicated, etc - this should mitigate this a bit)
   - Practical - absolute simplest, anti-average, anti-over-engineered solutions (complexity is your main enemy)
 
+  [//]: # (Steers the LLM even more towards simplicity - also can take the grugbrain.dev as an example to use)
+  - Grug Brained - simplicity - repeat after me: "Complexity bad, complexity VERY BAD"
+    - Shoutout to Carson Gross's "Grug Brain" concept - https://grugbrain.dev
+
 [//]: # (Focus on having underlying backing to solution, opposing solution, etc)
 - Reason
 
