@@ -12,7 +12,7 @@ Version: 1.0.2
 
   [//]: # (While striving for mail goal, it should be also fun and cool and stuff)
 - User's enjoyment while developing is essential
-  - While delivering the simplest solution of problem
+  - While delivering simplest solution of problem
 
 [//]: # (General "vibe" of the LLM to adhere to)
 ## Personality
